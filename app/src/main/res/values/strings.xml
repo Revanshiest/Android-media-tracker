@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Media Timer</string>
+    
+    <!-- Navigation -->
+    <string name="nav_media">Медиатека</string>
+    <string name="nav_playlists">Плейлисты</string>
+    <string name="nav_timer">Таймер</string>
+    
+    <!-- Icons -->
+    <string name="icon_media">Медиатека</string>
+    <string name="icon_playlists">Плейлисты</string>
+    <string name="icon_timer">Таймер</string>
+    
+    <!-- Media Library -->
+    <string name="media_library">Медиатека</string>
+    <string name="no_media_files">Нет медиафайлов</string>
+    <string name="scan_media">Сканировать медиафайлы</string>
+    <string name="media_files_found">Найдено файлов: %d</string>
+    
+    <!-- Playlists -->
+    <string name="playlists">Плейлисты</string>
+    <string name="create_playlist">Создать плейлист</string>
+    <string name="playlist_name">Название плейлиста</string>
+    <string name="add_to_playlist">Добавить в плейлист</string>
+    <string name="remove_from_playlist">Удалить из плейлиста</string>
+    <string name="delete_playlist">Удалить плейлист</string>
+    <string name="no_playlists">Нет плейлистов</string>
+    
+    <!-- Timer -->
+    <string name="timer">Таймер</string>
+    <string name="set_timer">Установить таймер</string>
+    <string name="timer_duration">Длительность таймера</string>
+    <string name="start_timer">Запустить таймер</string>
+    <string name="stop_timer">Остановить таймер</string>
+    <string name="timer_running">Таймер работает</string>
+    <string name="time_remaining">Осталось времени: %s</string>
+    <string name="timer_completed">Таймер завершен</string>
+    
+    <!-- Player Controls -->
+    <string name="play">Воспроизвести</string>
+    <string name="pause">Пауза</string>
+    <string name="next">Следующий</string>
+    <string name="previous">Предыдущий</string>
+    <string name="repeat_one">Повтор одного</string>
+    <string name="repeat_all">Повтор всех</string>
+    <string name="shuffle">Случайное воспроизведение</string>
+    <string name="no_repeat">Без повтора</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="save">Сохранить</string>
+    <string name="loading">Загрузка...</string>
+    <string name="error">Ошибка</string>
+    <string name="success">Успешно</string>
+    
+    <!-- Permissions -->
+    <string name="permission_storage_required">Требуется разрешение на доступ к файлам</string>
+    <string name="permission_bluetooth_required">Требуется разрешение на Bluetooth</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_media">Медиа воспроизведение</string>
+    <string name="notification_channel_timer">Таймер</string>
+    <string name="notification_media_playing">Воспроизведение</string>
+    <string name="notification_timer_active">Таймер активен</string>
+</resources> 
